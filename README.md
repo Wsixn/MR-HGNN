@@ -1,7 +1,7 @@
 
 ---
 
-# MR-HGNN: Multi-Relational Heterogeneous Graph Neural Network
+# MR-HGNN
 
 This repository contains the official PyTorch implementation of the proposed
 MR-HGNN framework described in the paper.
